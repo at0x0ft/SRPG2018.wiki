@@ -67,6 +67,6 @@ Flowchartにある、コマンドを登録したいBlockを選択 > +ボタン >
 - 必要に応じてボタンなどのオブジェクトを登録すればOK(scriptからでも動かせるらしい)。
 
 
-### (会話中や会話終了時などにおける)関数処理の呼び出し
+### 関数処理の呼び出し
 - 終了させたいBlock(in Flowchart)'s Inspector > +ボタン > scripting > Invoke Method
 - Object > Component > Methodの順で選択して、動かしたいmethodを選択すれば、勝手に動いてくれる。
