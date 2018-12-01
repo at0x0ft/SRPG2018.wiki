@@ -1,6 +1,6 @@
 ## 概略
 大体のシステムの形は以下の通りです。
-![このプロジェクトの、外部システム中心に見た概形](SRPG2018.wiki/image/placementFigure.png)
+![このプロジェクトの、外部システム中心に見た概形](wiki/image/placementFigure.png)
 
 
 - DOTWEEN---アニメーションを規定することが多い。
