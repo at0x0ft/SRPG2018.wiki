@@ -4,8 +4,10 @@ Fungus紹介サイトの多くは、動かしながら読むにはとても便�
 しかし、画像がふんだん過ぎるために、後で読み返すときが大変。
 そこで、自分流にまとめていきたい。
 
-参考サイトは、[【Unity】ゲームのちょっとした会話場面にFungusを使ってみる](https://coffee-ryo.hatenablog.com/entry/2018/07/11/224312)と、[Fungusの紹介と使い方](http://kto.hateblo.jp/?page=1519813064)
-
+参考サイトは以下の通り
+- [【Unity】ゲームのちょっとした会話場面にFungusを使ってみる](https://coffee-ryo.hatenablog.com/entry/2018/07/11/224312)と、
+- [Fungusの紹介と使い方](http://kto.hateblo.jp/?page=1519813064)
+- [Unityの使い方をメモしていくブログ](https://unity-memo.com/categories/Fungus/)
 
 ## 各オブジェクトのざっくりした意味
 どれも、Tools > Fungus > Createから作成可能。
@@ -17,9 +19,19 @@ hierarchy上に残る。
 - 全体の処理の流れを記述する場所。
 - シーンファイルと同一視出来そう。
 
+### View
+- 主に背景画像を動かすのに使用する。
+- Unity的には、メインカメラの位置を操作している挙動らしい。
+- 詳細は、FungusExamplesにあるTheHunterというサンプルがとても詳しいらしい。
+
 ### SayDialog
 - ノベルゲームにおけるセリフ窓。
 - 色んな所にattachして使っていく感じかも。
+- 大きさを変える際は、Canvas Scalerのパラメータを変えましょう。
+
+### MenuDialog
+- ノベルゲームにおける選択肢。
+- ボタンの見た目を変える場合は、子オブジェクトのOptionButtonの画像を差し替えましょう。
 
 ### Character
 - ノベルにおける立ち絵画像をオブジェクトしたやつ。
@@ -52,6 +64,10 @@ Flowchartにある、コマンドを登録したいBlockを選択 > +ボタン >
 ### Portrait
 - 立ち絵の動作情報が格納できる。場所移動やフェードアウト、立ち絵切り替えなども出来そう。
 
+### Conversation
+- 難しくない処理であれば、一連の会話におけるSay/Portraitの処理を1つのコマンドで終わらせてくれる凄いやつ。
+- 各行の処理はこの通り　[character] [portrait] [position] [hide] [<<< | >>>]: [Dialogue text]
+- 詳細はこちらのサイトを参考のこと　[Fungus: Conversation system](http://fungusdocs.snozbot.com/conversation_system.html)
 
 
 ## 具体的な処理方法
