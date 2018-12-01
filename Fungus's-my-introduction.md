@@ -15,14 +15,28 @@ Fungusを触りながら、今後使えそうな形に情報をまとめてい�
 
 ## 各名称のざっくりした意味
 ### Flowchart
-- キノコが生えてるオブジェクト及び、Scene/Game画面などと同様に画面として出てるやつ。
+- Tools > Fungus > Createから作成可能。
+- キノコが生えてるオブジェクトとして、hierarchyに出現する。
+- ダブルクリックすると、Scene/Game画面などと同様に、Flowchart画面が出てきて、色々出来る。
 - 全体の処理の流れを記述する場所。
 - シーンファイルと同一視出来そう。
 
+### SayDialog
+- Tools > Fungus > Createから作成可能。
+- hierarchy上に出現する。
+- ノベルゲームにおけるセリフ窓。
+- 色んな所にattachして使っていく感じかも。
+
 ### Block
-- Flowchartにある四角いやつ。
+- 何か作られてた。Flowchartにある四角いやつ。
 - この中に、処理を順番に追加していく。クリックしたらその詳細がInspectorで見れる。
 - スクリプトと同一視出来そう。
+
+### Say
+- (Flowchart's Inspector) > +ボタン > Narrative > Sayで作成可能。
+- Flowchart's InspectorのCommandsに出現する。
+- ノベルゲームにおける、クリックをしない場合に表示される一塊の台詞情報を表す。
+- Story Textに文章を打ち込むと、それが表示される準備がなされる。
 
 ### Character
 - 作成するとhierarchyに出てくるやつ。
