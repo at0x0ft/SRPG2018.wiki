@@ -60,8 +60,10 @@ Fungusを触りながら、今後使えそうな形に情報をまとめてい�
 - 立ち絵の動作情報が格納できる。場所移動やフェードアウト、立ち絵切り替えなども出来そう。
 
 ## 具体的な処理方法
-### 会話処理の発火
-追記予定
+### 会話処理の開始方法の設定
+- 開始させたいBlock(in Flowchart)'s Inspector > Execute On Event
+- 必要に応じてボタンなどのオブジェクトを登録すればOK(scriptからでも動かせるらしい)。
 
-### 会話終了時の処理の呼び出し
-追記予定
+### (会話中や会話終了時などにおける)関数処理の呼び出し
+- 終了させたいBlock(in Flowchart)'s Inspector > +ボタン > scripting > Invoke Method
+- Object > Component > Methodの順で選択して、動かしたいmethodを選択すれば、勝手に動いてくれる。
