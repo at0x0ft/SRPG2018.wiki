@@ -1,4 +1,4 @@
-Wiki Flow
+Fungus contents
 - [概要](https://github.com/at0x0ft/SRPG2018/wiki/Fungus-introduction#%E6%A6%82%E8%A6%81)
 - [hierarchyオブジェクト](https://github.com/at0x0ft/SRPG2018/wiki/Fungus-introduction#%E5%90%84%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%81%96%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%97%E3%81%9F%E6%84%8F%E5%91%B3)
 - [Flowchartオブジェクト](https://github.com/at0x0ft/SRPG2018/wiki/Fungus-introduction#%E5%90%84flowchart%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%81%96%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%97%E3%81%9F%E8%AA%AC%E6%98%8E)
