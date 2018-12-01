@@ -6,11 +6,6 @@ Fungus紹介サイトの多くは、動かしながら読むにはとても便�
 Fungus初見さんは、参考サイトのうちどれか面白そうなものを実際に手を動かすのがよさそう。
 僕は1つ目のみ手を動かして、他は目を通すだけでした。
 
-参考サイトは以下の通り
-- [【Unity】ゲームのちょっとした会話場面にFungusを使ってみる](https://coffee-ryo.hatenablog.com/entry/2018/07/11/224312)
-- [Fungusの紹介と使い方](http://kto.hateblo.jp/?page=1519813064)
-- [Unityの使い方をメモしていくブログ](https://unity-memo.com/categories/Fungus/)
-
 ## 各オブジェクトのざっくりした意味
 どれも、Tools > Fungus > Createから作成可能。
 hierarchy上に残る。
@@ -84,3 +79,8 @@ Flowchartにある、コマンドを登録したいBlockを選択 > +ボタン >
 
 ### 背景画像の設定
 Project viewから、画像をhierarchyにD&Dで終了。
+
+## 参考サイト
+- [【Unity】ゲームのちょっとした会話場面にFungusを使ってみる](https://coffee-ryo.hatenablog.com/entry/2018/07/11/224312)
+- [Fungusの紹介と使い方](http://kto.hateblo.jp/?page=1519813064)
+- [Unityの使い方をメモしていくブログ](https://unity-memo.com/categories/Fungus/)
