@@ -51,20 +51,31 @@ hierarchy上に残る。
 - スクリプトと同一視出来そう。
 
 ## 各コマンドのざっくりした説明
-Flowchartにある、コマンドを登録したいBlockを選択 > +ボタン > Narrativeで作成可能。
+(Flowchartにある、コマンドを登録したい)Blockを選択 > +ボタン で作成一覧が表示できる。
 登録したBlockのCommandsに出現する。
 
 ### Say
+- Narrative > Sayで作成可能
 - ノベルゲームにおける、クリックをしない場合に表示される一塊の台詞情報を表す。
 - Story Textに文章を打ち込むと、それが表示される準備がなされる。
 
 ### Portrait
+- Narrative > Portraitで作成可能
 - 立ち絵の動作情報が格納できる。場所移動やフェードアウト、立ち絵切り替えなども出来そう。
 
 ### Conversation
+- Narrative > Conversationで作成可能
 - 難しくない処理であれば、一連の会話におけるSay/Portraitの処理を1つのコマンドで終わらせてくれる凄いやつ。
 - 各行の処理はこの通り　[character] [portrait] [position] [hide] [<<< | >>>]: [Dialogue text]
 - 詳細はこちらのサイトを参考のこと　[Fungus: Conversation system](http://fungusdocs.snozbot.com/conversation_system.html)
+
+### Fade To View
+- Camera > Fade To Viewで作成可能。
+- 画面をフェードアウトさせて、カメラにViewを表示させる演出が可能。
+
+### Move To View
+- Camera > Move To Viewで作成可能。
+- カメラを指定したViewに移動させる演出が可能。
 
 
 ## 具体的な処理方法
