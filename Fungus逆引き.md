@@ -7,9 +7,19 @@ introductionは、個々の用語やシステムの情報をまとめていた�
 - Block's Inspectorと書いてある場合は、目的の処理をさせたいBlockをクリックしたら出てくるInspectorのことを指します。
 
 ## フロー制御系
-### 会話処理の開始方法の設定
+### フローを開始させたい
 - Block's Inspector > Execute On Event
 - 必要に応じてボタンなどのオブジェクトを登録すればOK(scriptからでも動かせるらしい)。
+
+### 選択肢を出して分岐させたい
+- Block's Inspector > +ボタン > Narrative > Menu
+- 複数登録すれば、好きに分岐できます
+- Text-選択肢の名称
+- TargetBlock-行先
+
+### 別のSceneに飛ばせたい
+- Block's Inspector > +ボタン > Flow > LoadScene
+- StringValに打ち込んだSceneに飛びます(要,行先SceneのBuildSettingへの登録)
 
 ## 処理系
 ### 関数処理の呼び出し
