@@ -24,3 +24,4 @@ Project viewから、画像をhierarchyにD&Dで終了。
 - 台詞の色がおかしい！ - Sceneをセーブして再開すると、何か上手くいきやすい
 - 話者名がおかしい！ - conversation中なら、Character_hogeの文章をタイポしていることが多い。直そう
 - LoadSceneで飛べない! - File>BuildSettingから、飛ぶ先のSceneを追加だけしておきましょう(Buildは不要)
+- 再生ボタン押したのに動かない！ - Flowchartの中に、GameStartedを設定したBlockが無いと動きません。
