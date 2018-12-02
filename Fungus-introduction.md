@@ -83,19 +83,6 @@ hierarchy上に残る。
 - Flowchart上での矢印は大体これ。
 - CallMode-Stopだと、処理が移ったときに現ブロックの処理が止まるらしい。逆に言うと、止まらない選択肢があるということなので、コルーチンみたいなことが出来そう。
 
-## 具体的な処理方法
-### 会話処理の開始方法の設定
-- 開始させたいBlock(in Flowchart)'s Inspector > Execute On Event
-- 必要に応じてボタンなどのオブジェクトを登録すればOK(scriptからでも動かせるらしい)。
-
-
-### 関数処理の呼び出し
-- 終了させたいBlock(in Flowchart)'s Inspector > +ボタン > scripting > Invoke Method
-- Object > Component > Methodの順で選択して、動かしたいmethodを選択すれば、勝手に動いてくれる。
-
-### 背景画像の設定
-Project viewから、画像をhierarchyにD&Dで終了。
-
 ## 参考サイト
 - [【Unity】ゲームのちょっとした会話場面にFungusを使ってみる](https://coffee-ryo.hatenablog.com/entry/2018/07/11/224312)
 - [Fungusの紹介と使い方](http://kto.hateblo.jp/?page=1519813064)
