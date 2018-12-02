@@ -30,6 +30,9 @@ introductionは、個々の用語やシステムの情報をまとめていた�
 ### 背景画像の設定
 Project viewから、画像をhierarchyにD&Dで終了。
 
+### フェードインとかフェードアウトしたい
+- Block's Inspector > +ボタン > Camera > FadeScreen
+
 ## バグ対処方法(経験則)
 - 台詞の色がおかしい！ - Sceneをセーブして再開すると、何か上手くいきやすい
 - 話者名がおかしい！ - conversation中なら、Character_hogeの文章をタイポしていることが多い。直そう
